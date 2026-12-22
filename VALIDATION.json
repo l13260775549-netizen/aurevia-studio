@@ -1,0 +1,99 @@
+{
+  "product": "Aurevia Studio",
+  "bundle_version": "1.0.2",
+  "date": "2026-11-23",
+  "included_skills": [
+    "aurevia-studio",
+    "capcut-edit",
+    "elevenlabs-web-voiceover"
+  ],
+  "scope": "Editorial documentation patch. Installation and dependency code is inherited from 1.0.1.",
+  "release_checks": [
+    "Both ZIP archives can be opened independently and pass all CRC checks.",
+    "All expected files have unique, relative names and pass the bundled SHA-256 inventory.",
+    "Only listed editorial and release documents, the bundle version and integrity records changed from 1.0.1.",
+    "Both ZIP archives contain identical editorial instructions from the shared skill source.",
+    "Both installer entry points are present; the macOS launcher and bootstrap retain execute permissions."
+  ],
+  "online_install_performed_this_version": false,
+  "native_capcut_opened_this_version": false,
+  "earlier_validation": {
+    "product": "Aurevia Studio",
+    "bundle_version": "1.0.1",
+    "date": "2026-11-10",
+    "included_skills": [
+      "aurevia-studio",
+      "capcut-edit",
+      "elevenlabs-web-voiceover"
+    ],
+    "macos_arm64": {
+      "complete_isolated_online_install": "passed",
+      "reinstall_and_existing_skill_backups": "passed",
+      "private_python_node_capcut_ffmpeg_model_font_checks": "passed",
+      "installed_media_preparation": "passed",
+      "installed_capcut_read_only_check": "passed",
+      "real_english_audio_transcription": "passed; 18.651 seconds, 40 words matched approved copy, no runtime warnings",
+      "capcut_project_write_test": false,
+      "capcut_gui_open_test": false
+    },
+    "macos_intel": {
+      "node_ffmpeg_ffprobe_full_archive_hashes": "passed",
+      "binary_architecture_and_minimum_os": "passed",
+      "python_locked_binary_wheel_resolution": "passed; 26 packages",
+      "native_install_or_execution_test": false
+    },
+    "windows_x64": {
+      "powershell_syntax_and_simulated_dry_run": "passed",
+      "process_path_runtime_logic_tests": "passed",
+      "uv_node_full_archive_hashes": "passed",
+      "python_locked_binary_wheel_resolution": "passed; 28 packages",
+      "vc_runtime_official_archive_hash": "passed",
+      "vc_runtime_install_execution_test": false,
+      "ffmpeg_official_sha256_pinned": true,
+      "ffmpeg_range_checks": "ZIP directory, README CRC, libx264/libzimg/zscale/tonemap listing, both EXE x86_64 headers passed",
+      "ffmpeg_full_archive_hash_locally_verified": false,
+      "native_install_or_capcut_execution_test": false
+    },
+    "installer_safety": {
+      "archive_traversal_rejected": true,
+      "existing_skill_backup_and_failure_rollback": "passed",
+      "credentials_or_user_media_in_bundle": false,
+      "production_video_projects_modified": false,
+      "tts_credits_consumed": false
+    },
+    "limitations": [
+      "Online installers; large external tools/model are downloaded, not embedded.",
+      "Windows and Intel Mac have not undergone native end-to-end installation.",
+      "CapCut/Codex apps, browser automation capabilities, personal account login and needed OS authorization are recipient prerequisites.",
+      "CapCut draft file checks do not prove native GUI compatibility."
+    ],
+    "base_validation_version": "1.0.0",
+    "patch_validation": {
+      "regression_tests": {
+        "passed": 7,
+        "scope": "Node conversion code with isolated draft persistence; Python native grouping validator; no native app fixture writes"
+      },
+      "python_syntax": "passed",
+      "helper_help": "passed",
+      "dependencies_unchanged": true,
+      "online_downloads_or_installs_this_patch": false,
+      "native_ui_validation": {
+        "status": "passed",
+        "platform": "macOS Apple Silicon",
+        "capcut_version": "9.7.1",
+        "control_label": "对全部主字幕生效",
+        "control_visible": true,
+        "control_checked": true,
+        "caption_count": 7,
+        "test": "Changed only the first subtitle font size from 7 to 8; all seven changed. Cmd+Z restored all seven to 7. Text and timing unchanged.",
+        "full_playback_verified": false,
+        "windows_native_ui_verified": false,
+        "release_note": "macOS CapCut 9.7.1 原生界面实测通过：出现并勾选「对全部主字幕生效」，只改第一条字号7→8后全部7条同步；撤销后全部恢复7，文案和时间未变。Windows未做本次原生界面实测。"
+      },
+      "native_windows_or_intel_install_test": false,
+      "archive_checks": "CRC, relative SHA256 inventory, entry set, dependency identity and installer mode checked during publication"
+    },
+    "inherited_checks_date": "2026-11-09",
+    "inherited_checks_repeated_for_this_patch": false
+  }
+}

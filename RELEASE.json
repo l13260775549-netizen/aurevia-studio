@@ -1,0 +1,21 @@
+{
+  "product": "Aurevia Studio",
+  "version": "1.0.2",
+  "date": "2026-11-23",
+  "previous_version": "1.0.1",
+  "dependencies_changed": false,
+  "archives": [
+    {
+      "file": "Aurevia-Studio-macOS-v1.0.2.zip",
+      "bytes": 110001,
+      "files": 37,
+      "sha256": "ae514091e4050398d317b80b15e91bab99d16a4bb0122000f7271ea18577ffbd"
+    },
+    {
+      "file": "Aurevia-Studio-Windows-v1.0.2.zip",
+      "bytes": 110442,
+      "files": 37,
+      "sha256": "d233296228333a90b672cc22122428615ac8351028b0651590a2e5d800a6e458"
+    }
+  ]
+}
